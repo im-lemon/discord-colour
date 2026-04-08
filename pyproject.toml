@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "discord-colour"
+version = "0.1.1"
+description = "A package that generates coloured codeblocks for discord using syntax highlighted codeblocks"
+authors = [
+    { name="im-lemon", email="brustenlode@gmail.com" }
+]
+readme = "readme.md"
+requires-python = ">=3.7"
+dependencies = []
