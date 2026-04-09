@@ -1,3 +1,3 @@
-from .colors import Color
+from .colours import Colour
 from .codeblock import Codeblock
-__all__ = ["Color", "Codeblock"]
+__all__ = ["Colour", "Codeblock"]

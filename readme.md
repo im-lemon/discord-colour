@@ -13,7 +13,7 @@ Its purpose is to make it easier to implement code blocks for your bot, or your 
 
 Installation:
 ``pip install discord_colour``\
-usage : ```Color.green(text)```
+usage : ```Colour.green(text)```
 
 It also allows you to make codeblocks with ``Codeblock.codeblock(text)``.
 

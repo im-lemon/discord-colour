@@ -1,4 +1,4 @@
-class Color:
+class Colour:
 
     @classmethod
     def green(cls, text):
